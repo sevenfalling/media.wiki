@@ -1,7 +1,10 @@
 (the use of all lower-case except for one specific use of the letter “c” is truly intentional)
 
 ![IMG_0012](https://github.com/mission23/media/assets/140292625/dc52a44b-3a8a-4922-bf4b-c2fcb9dc7aae)
-the servants of the Creator
+
+the servants of the Creator, micah and tomtom 
+from the sistine chapel ceiling
+
 
 # welcome
 welcome to the media professionals wiki that provides one source for Servant-written articles and background information intended for media professionals on topics related to the Creator’s mission 23 for life on earth. 
